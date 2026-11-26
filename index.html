@@ -4,207 +4,254 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gold Barber Shop em Pindamonhangaba. Profissionalismo e respeito em cada corte. Agende seu horário!">
-  <title>Gold Barber | Profissionalismo e Respeito</title>
+
+  <title>Gold Barber Shop | Barbearia em Pindamonhangaba</title>
+  <meta name="description" content="Gold Barber Shop em Pindamonhangaba. Cortes masculinos, barba, sobrancelha e barboterapia. Profissionalismo e respeito. Agende seu horário online.">
+  <meta name="theme-color" content="#10100f">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Gold Barber Shop",
+    "description": "Barbearia masculina em Pindamonhangaba.",
+    "url": "https://gold-barber-sable.vercel.app",
+    "telephone": "+5512988565206",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Dr. Vicente Bottiglieri, 2109",
+      "addressLocality": "Pindamonhangaba",
+      "addressRegion": "SP",
+      "postalCode": "12412-220",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/gold_barber_shop_01/"
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
-  <header>
-    <div class="container nav">
-      <a href="#inicio" class="logo">
-        GOLD BARBER
-        <span>PROFISSIONALISMO E RESPEITO</span>
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-content">
+
+      <a href="#inicio" class="logo" aria-label="Gold Barber - Início">
+        GOLD <span>BARBER</span>
       </a>
 
-      <button class="mobile-menu" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
+      <button
+        class="mobile-menu"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        ⋮
+      </button>
 
-      <nav class="links" id="menu">
+      <nav class="links" id="menu" aria-label="Menu principal">
         <a href="#inicio">Início</a>
         <a href="#servicos">Serviços</a>
         <a href="#sobre">Sobre</a>
         <a href="#equipe">Equipe</a>
-        <a href="#contato" class="btn">AGENDAR HORÁRIO</a>
+        <a href="#contato" class="nav-cta">Agendar</a>
       </nav>
+
     </div>
   </header>
 
   <main>
 
-    <!-- APRESENTAÇÃO -->
+    <!-- INÍCIO -->
     <section class="hero" id="inicio">
-      <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow">⚜ PROFISSIONALISMO E RESPEITO ⚜</div>
+      <div class="hero-overlay"></div>
 
-          <h1>Seu estilo.<br><span>Nossa dedicação.</span></h1>
+      <div class="container hero-content">
+        <span class="eyebrow">GOLD BARBER SHOP</span>
 
-          <p>
-            Mais que um corte, cuidado em cada detalhe.
-            Um ambiente preparado para você renovar
-            seu visual com qualidade e personalidade.
-          </p>
+        <h1>
+          Seu estilo.<br>
+          <span>Nossa dedicação.</span>
+        </h1>
 
-          <a href="https://goldbarber.up.railway.app"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn">
-            AGENDAR MEU HORÁRIO →
+        <p>
+          Profissionalismo e respeito em cada detalhe.
+          Um espaço pensado para cuidar do seu estilo.
+        </p>
+
+        <div class="hero-buttons">
+          <a
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Agendar horário
+          </a>
+
+          <a href="#servicos" class="btn btn-outline">
+            Conhecer serviços
           </a>
         </div>
       </div>
     </section>
 
     <!-- SERVIÇOS -->
-    <section class="services" id="servicos">
+    <section class="section services" id="servicos">
       <div class="container">
 
         <div class="section-heading">
-          <div class="eyebrow">O QUE OFERECEMOS</div>
+          <span class="eyebrow">GOLD BARBER</span>
           <h2>Nossos serviços</h2>
-          <p>Qualidade, cuidado e atenção em cada detalhe.</p>
+          <p>Toque em um serviço para agendar seu horário.</p>
         </div>
 
-        <div class="service-grid">
+        <div class="service-highlights">
 
-          <div class="service-card">
-            <div class="service-icon">✂</div>
+          <a
+            class="service-highlight"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Agendar corte - R$ 40,00"
+          >
+            <div class="service-icon" aria-hidden="true">✂</div>
             <h3>Corte</h3>
-            <p>Cortes clássicos e modernos, com acabamento cuidadoso.</p>
-            <div class="price">R$ 35,00</div>
-          </div>
+            <p class="service-highlight-price">R$ 40,00</p>
+          </a>
 
-          <div class="service-card">
-            <div class="service-icon">♧</div>
+          <a
+            class="service-highlight"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Agendar barba - R$ 40,00"
+          >
+            <div class="service-icon" aria-hidden="true">✦</div>
             <h3>Barba</h3>
-            <p>Modelagem e alinhamento para valorizar seu visual.</p>
-            <div class="price">R$ 35,00</div>
-          </div>
+            <p class="service-highlight-price">R$ 40,00</p>
+          </a>
 
-          <div class="service-card">
-            <div class="service-icon">✦</div>
-            <h3>Corte + Barba</h3>
-            <p>O combo completo para renovar seu estilo.</p>
-            <div class="price">R$ 70,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">✧</div>
-            <h3>Corte + Barba + Sobrancelha</h3>
-            <p>Um cuidado completo para o seu visual.</p>
-            <div class="price">R$ 80,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">◈</div>
-            <h3>Corte na tesoura</h3>
-            <p>Técnica e precisão para um acabamento diferenciado.</p>
-            <div class="price">R$ 40,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">✂</div>
-            <h3>Corte navalhado / Shaver</h3>
-            <p>Acabamento rente e definição do corte.</p>
-            <div class="price">R$ 40,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">♧</div>
-            <h3>Corte navalhado + Barba</h3>
-            <p>Combinação de corte e barba com acabamento preciso.</p>
-            <div class="price">R$ 75,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">✦</div>
-            <h3>Corte navalhado + Sobrancelha</h3>
-            <p>Detalhes que fazem a diferença no resultado.</p>
-            <div class="price">R$ 50,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">✧</div>
-            <h3>Corte + Sobrancelha</h3>
-            <p>Corte alinhado com cuidado nos detalhes.</p>
-            <div class="price">R$ 45,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">♢</div>
+          <a
+            class="service-highlight"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Agendar sobrancelha - R$ 10,00"
+          >
+            <div class="service-icon" aria-hidden="true">◇</div>
             <h3>Sobrancelha</h3>
-            <p>Limpeza e alinhamento para valorizar o rosto.</p>
-            <div class="price">R$ 10,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">◉</div>
-            <h3>Barboterapia</h3>
-            <p>Cuidados especiais com vapor de ozônio.</p>
-            <div class="price">R$ 45,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">♧</div>
-            <h3>Barba + Pezinho</h3>
-            <p>Barba alinhada e acabamento na medida.</p>
-            <div class="price">R$ 55,00</div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon">✦</div>
-            <h3>Corte + Depilação de nariz</h3>
-            <p>Mais cuidado e atenção aos pequenos detalhes.</p>
-            <div class="price">R$ 55,00</div>
-          </div>
+            <p class="service-highlight-price">R$ 10,00</p>
+          </a>
 
         </div>
+
+        <div class="service-extras">
+          <h3>Serviços adicionais</h3>
+
+          <a
+            class="service-extra-row"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Barboterapia com Vapor de Ozônio</span>
+            <strong>R$ 50,00</strong>
+          </a>
+
+          <a
+            class="service-extra-row"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Depilação de nariz</span>
+            <strong>R$ 20,00</strong>
+          </a>
+
+          <a
+            class="service-extra-row"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Corte na tesoura</span>
+            <strong>R$ 45,00</strong>
+          </a>
+
+          <a
+            class="service-extra-row"
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Corte navalhado / Shaver</span>
+            <strong>R$ 45,00</strong>
+          </a>
+        </div>
+
+        <p class="service-combinations-note">
+          Combinações de serviços também disponíveis no agendamento online.
+        </p>
+
+        <div class="services-action">
+          <a
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Agendar meu horário
+          </a>
+        </div>
+
       </div>
     </section>
 
-    <!-- SOBRE A BARBEARIA -->
-    <section id="sobre">
+    <!-- SOBRE -->
+    <section class="section about" id="sobre">
       <div class="container about-grid">
 
-        <img
-          class="about-image"
-          src="assets/file_00000000e110820e8b64e53ac8793110.png"
-          alt="Ambiente da Gold Barber"
-        >
+        <div class="about-image">
+          <img
+            src="assets/file_00000000e110820e8b64e53ac8793110.png"
+            alt="Ambiente da Gold Barber Shop"
+            loading="lazy"
+          >
+        </div>
 
         <div class="about-text">
-          <div class="eyebrow">NOSSA ESSÊNCIA</div>
+          <span class="eyebrow">NOSSA HISTÓRIA</span>
 
-          <h2>Mais que uma barbearia. Um espaço de estilo.</h2>
+          <h2>Mais do que estilo, dedicação.</h2>
 
           <p>
-            A Gold Barber nasceu da iniciativa de Bruno,
-            que construiu a barbearia do zero com dedicação
-            e o propósito de oferecer um atendimento de qualidade.
+            A Gold Barber nasceu da dedicação de Bruno,
+            fundador e barbeiro, com o propósito de oferecer
+            um atendimento de qualidade e um ambiente
+            acolhedor para cada cliente.
           </p>
 
           <p>
-            Hoje, ao lado de Pedro e Victor, a equipe mantém
-            o compromisso com profissionalismo, respeito
-            e atenção em cada atendimento.
+            Hoje, ao lado de Pedro, Bruno segue trabalhando
+            com atenção aos detalhes, valorizando cada atendimento.
           </p>
 
-          <p>
-            Aqui, você encontra um ambiente pensado para
-            cuidar do visual e aproveitar o momento.
+          <p class="about-highlight">
+            PROFISSIONALISMO E RESPEITO
           </p>
 
-          <a href="https://www.instagram.com/gold_barber_shop_01/"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn">
-            CONHEÇA NOSSO INSTAGRAM
+          <a href="#equipe" class="btn btn-outline">
+            Conheça nossa equipe
           </a>
         </div>
 
@@ -212,115 +259,144 @@
     </section>
 
     <!-- EQUIPE -->
-    <section class="team" id="equipe">
+    <section class="section team" id="equipe">
       <div class="container">
 
         <div class="section-heading">
-          <div class="eyebrow">QUEM CUIDA DO SEU ESTILO</div>
+          <span class="eyebrow">QUEM FAZ ACONTECER</span>
           <h2>Nossa equipe</h2>
-          <p>Três profissionais, o mesmo compromisso com qualidade.</p>
+          <p>Profissionais dedicados ao seu estilo.</p>
         </div>
 
         <div class="team-grid">
 
-          <div class="team-card">
-            <div class="team-initial">B</div>
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">B</div>
             <h3>Bruno</h3>
             <p>Fundador e barbeiro</p>
-          </div>
+          </article>
 
-          <div class="team-card">
-            <div class="team-initial">P</div>
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">P</div>
             <h3>Pedro</h3>
             <p>Barbeiro</p>
-          </div>
-
-          <div class="team-card">
-            <div class="team-initial">V</div>
-            <h3>Victor</h3>
-            <p>Barbeiro</p>
-          </div>
+          </article>
 
         </div>
       </div>
     </section>
 
     <!-- AGENDAMENTO E CONTATO -->
-    <section class="booking" id="contato">
-      <div class="container">
+    <section class="section booking" id="contato">
+      <div class="container booking-content">
 
-        <div class="eyebrow">SEU PRÓXIMO VISUAL COMEÇA AQUI</div>
+        <span class="eyebrow">SEU PRÓXIMO CORTE</span>
 
-        <h2>Seu estilo merece<br>esse cuidado.</h2>
+        <h2>Pronto para renovar o visual?</h2>
 
-        <p>Escolha seu horário e venha conhecer a Gold Barber.</p>
+        <p>
+          Escolha seu serviço, selecione o horário
+          e agende diretamente pelo nosso sistema.
+        </p>
 
-        <div class="contact-buttons">
-
-          <a href="https://goldbarber.up.railway.app"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn">
-            AGENDAR HORÁRIO →
+        <div class="booking-buttons">
+          <a
+            href="https://goldbarber.up.railway.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Agendar online
           </a>
 
-          <a href="https://wa.me/5512988565206"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="btn btn-outline">
-            FALAR PELO WHATSAPP
-          </a>
-
-        </div>
-
-        <div class="contact-info">
-          <p><strong>Endereço</strong></p>
-          <p>R. Dr. Vicente Bottiglieri, 2109</p>
-          <p>Lot. Alfredo Abilio Flores</p>
-          <p>Pindamonhangaba – SP</p>
-
-          <a href="https://www.google.com/maps/place/Gold+Barber+Shop/@-22.9465126,-45.4760398,15z/"
-             target="_blank"
-             rel="noopener noreferrer"
-             class="map-link">
-            VER LOCALIZAÇÃO NO GOOGLE MAPS →
+          <a
+            href="https://wa.me/5512988565206?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Gold%20Barber."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Falar no WhatsApp
           </a>
         </div>
 
-        <div class="hours">
-          <h3>Horários de funcionamento</h3>
-          <p>Segunda a sexta: 09h–13h e 15h30–20h</p>
-          <p>Sábado: 09h–13h e 14h–17h</p>
-        </div>
+        <div class="booking-info">
 
+          <div class="info-block">
+            <h3>Endereço</h3>
+
+            <p>
+              R. Dr. Vicente Bottiglieri, 2109<br>
+              Lot. Alfredo Abilio Flores<br>
+              Pindamonhangaba - SP
+            </p>
+
+            <a
+              href="https://maps.app.goo.gl/q9HRs18ax8Pb5zor6"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver no Google Maps
+            </a>
+          </div>
+
+          <div class="info-block">
+            <h3>Horários de atendimento</h3>
+
+            <p>
+              Segunda a sexta<br>
+              09:00 às 13:00<br>
+              15:30 às 20:00
+            </p>
+
+            <p>
+              Sábado<br>
+              09:00 às 13:00<br>
+              14:00 às 17:00
+            </p>
+          </div>
+
+        </div>
       </div>
     </section>
 
   </main>
 
-  <footer>
-    <div class="container">
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
 
-      <div class="logo">
-        GOLD BARBER
-        <span>PROFISSIONALISMO E RESPEITO</span>
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          GOLD <span>BARBER</span>
+        </a>
+        <p>PROFISSIONALISMO E RESPEITO</p>
       </div>
 
-      <div class="footer-social">
-        <a href="https://www.instagram.com/gold_barber_shop_01/"
-           target="_blank"
-           rel="noopener noreferrer">Instagram</a>
-        <a href="https://wa.me/5512988565206"
-           target="_blank"
-           rel="noopener noreferrer">WhatsApp</a>
+      <div class="footer-links">
+        <a
+          href="https://www.instagram.com/gold_barber_shop_01/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram
+        </a>
+
+        <a
+          href="https://wa.me/5512988565206"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp
+        </a>
       </div>
 
-      <p>© 2026 Gold Barber. Todos os direitos reservados.</p>
+    </div>
 
+    <div class="container footer-bottom">
+      <p>© 2026 Gold Barber Shop. Todos os direitos reservados.</p>
     </div>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
