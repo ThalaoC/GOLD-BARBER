@@ -1,0 +1,6 @@
+.env
+.env.*
+/kit-*.zip
+/previa/
+
+.vercel

@@ -100,6 +100,11 @@ button:focus-visible {
   margin-top: 5px;
 }
 
+.header .logo img {
+  width: clamp(108px, 19vw, 150px);
+  height: auto;
+}
+
 /* LINKS DO MENU */
 
 .links {
@@ -145,6 +150,10 @@ button:focus-visible {
   border-radius: 5px;
 }
 
+.mobile-whatsapp {
+  display: none;
+}
+
 /* =========================
    BOTÕES
 ========================= */
@@ -178,6 +187,7 @@ button:focus-visible {
   color: var(--gold);
 }
 
+
 .btn-outline:hover {
   background: var(--gold);
   color: var(--black);
@@ -191,6 +201,7 @@ button:focus-visible {
   position: relative;
   min-height: 660px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   background:
     linear-gradient(
@@ -216,6 +227,7 @@ button:focus-visible {
 .hero-content {
   position: relative;
   z-index: 1;
+  margin-block: auto;
   padding-block: 100px;
 }
 
@@ -240,7 +252,12 @@ button:focus-visible {
   color: var(--gold);
 }
 
-.hero p {
+.hero h1 .hero-word {
+  display: inline-block;
+  color: inherit;
+}
+
+.hero-content > p {
   color: #c2beb7;
   max-width: 480px;
   font-size: 15px;
@@ -288,6 +305,53 @@ button:focus-visible {
   background: var(--dark);
 }
 
+.visit-band {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(to bottom, transparent 50%, var(--dark) 50%);
+}
+
+.visit-highlights {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+}
+
+.visit-highlights li {
+  position: relative;
+  padding: 18px 18px 18px 54px;
+  border: 1px solid #ddcfbc;
+  border-radius: 14px;
+  background: #fcf8f2;
+  color: #201b16;
+}
+
+.visit-highlights li::before {
+  content: "✓";
+  position: absolute;
+  top: 19px;
+  left: 16px;
+  width: 25px;
+  line-height: 25px;
+  border-radius: 50%;
+  background: #997031;
+  color: white;
+  text-align: center;
+}
+
+.visit-highlights p {
+  margin-top: 4px;
+  color: #5d5043;
+  font-size: 14px;
+}
+
+.visit-highlights a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .service-highlights {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -321,10 +385,10 @@ button:focus-visible {
 }
 
 .service-icon {
-  color: var(--gold);
-  font-size: 30px;
-  line-height: 1;
-  margin-bottom: 20px;
+  width: 84px;
+  height: 56px;
+  object-fit: contain;
+  margin: 0 auto 20px;
 }
 
 .service-highlight h3 {
@@ -514,7 +578,7 @@ button:focus-visible {
       #10100fe8,
       #10100fe8
     ),
-    url('assets/1gold.jpg.jpeg') center / cover no-repeat;
+    url('assets/contato-gold-barber.jpg') center / cover no-repeat;
 }
 
 .booking-content {
@@ -566,6 +630,10 @@ button:focus-visible {
   color: var(--gold);
   font-size: 13px;
   font-weight: 700;
+}
+
+.info-block > a + p {
+  margin-top: 1lh;
 }
 
 .info-block a:hover {
@@ -639,6 +707,22 @@ button:focus-visible {
 ========================= */
 
 @media (max-width: 700px) {
+  .mobile-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    margin-left: auto;
+    margin-right: 14px;
+    padding-inline: 10px;
+    color: var(--black);
+    background: var(--gold);
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  .hero-buttons .btn {
+    min-height: 48px;
+  }
   html {
     scroll-padding-top: 70px;
   }
@@ -668,6 +752,8 @@ button:focus-visible {
 
   .links.active {
     display: flex;
+    max-height: calc(100dvh - 70px);
+    overflow-y: auto;
   }
 
   .links a {
@@ -695,6 +781,15 @@ button:focus-visible {
     padding-block: 75px;
   }
 
+  .visit-band {
+    background: var(--dark);
+  }
+
+  .visit-highlights {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
   .hero h1 {
     font-size: clamp(42px, 9vw, 60px);
   }
@@ -712,7 +807,8 @@ button:focus-visible {
   }
 
   .service-icon {
-    font-size: 25px;
+    width: 52px;
+    height: 36px;
     margin-bottom: 15px;
   }
 
@@ -758,6 +854,24 @@ button:focus-visible {
   .footer-links {
     justify-content: center;
   }
+
+  .logo,
+  .footer-links a,
+  .info-block a,
+  .btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo {
+    flex-direction: column;
+  }
+
+  .hero .btn-outline {
+    background: var(--black);
+  }
 }
 
 /* =========================
@@ -775,7 +889,7 @@ button:focus-visible {
   }
 
   .hero h1 {
-    font-size: 42px;
+    font-size: clamp(30px, 9vw, 36px);
   }
 
   .hero-buttons .btn,
@@ -783,12 +897,27 @@ button:focus-visible {
     width: 100%;
   }
 
+  .service-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .service-highlight {
+    display: grid;
+    grid-template-columns: 44px 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    text-align: left;
+  }
+
+  .service-icon,
   .service-highlight h3 {
-    font-size: 15px;
+    margin: 0;
   }
 
   .service-highlight-price {
-    font-size: 18px;
+    font-size: 20px;
+    white-space: nowrap;
   }
 
   .service-extra-row {

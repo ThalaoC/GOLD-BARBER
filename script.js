@@ -2,6 +2,25 @@
 const menu = document.getElementById('menu');
 const menuButton = document.querySelector('.mobile-menu');
 
+document.addEventListener('DOMContentLoaded', () => {
+  if (!window.gsap || !window.ScrollTrigger) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    gsap.from('.hero-word', {
+      opacity: 0, y: 10, duration: 0.36, stagger: 0.08, clearProps: 'opacity,transform'
+    });
+
+    ScrollTrigger.batch('.visit-highlights li', {
+      start: 'top 98%',
+      once: true,
+      onEnter: cards => gsap.from(cards, {
+        opacity: 0.25, y: 16, duration: 0.45, stagger: 0.08, clearProps: 'opacity,transform'
+      })
+    });
+  });
+});
+
 if (menu && menuButton) {
 
   function fecharMenu() {
@@ -38,8 +57,9 @@ if (menu && menuButton) {
 
   // Fecha ao pressionar Escape
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && menu.classList.contains('active')) {
       fecharMenu();
+      menuButton.focus();
     }
   });
 
